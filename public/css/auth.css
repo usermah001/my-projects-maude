@@ -1,0 +1,238 @@
+/* Maude International School Academy - Login pages */
+.auth-page {
+    --auth-navy: #07377f;
+    --auth-blue: #0752bd;
+    --auth-blue-light: #eaf3ff;
+    --auth-gold: #ffc52e;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    background:
+        radial-gradient(ellipse at 14% 12%, rgba(183, 215, 255, .65), transparent 34%),
+        radial-gradient(ellipse at 88% 20%, rgba(203, 226, 255, .72), transparent 32%),
+        linear-gradient(145deg, #f9fcff 0%, #edf5ff 52%, #e4efff 100%);
+    color: #092d70;
+    font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+.auth-shell {
+    position: relative;
+    z-index: 3;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 42px 20px 28px;
+}
+
+.auth-home {
+    position: absolute;
+    top: 28px;
+    left: clamp(20px, 5vw, 72px);
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #164a9d;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: color .2s ease, transform .2s ease;
+}
+.auth-home:hover { color: #062b70; transform: translateX(-3px); }
+.auth-home-arrow { font-size: 20px; line-height: 1; }
+
+.auth-card {
+    width: min(100%, 420px);
+    position: relative;
+    z-index: 2;
+    padding: 34px 36px 30px;
+    border: 1px solid rgba(130, 177, 237, .55);
+    border-radius: 19px;
+    background: rgba(255, 255, 255, .91);
+    box-shadow: 0 22px 65px rgba(10, 61, 137, .13), 0 3px 12px rgba(10, 61, 137, .05);
+    text-align: center;
+    backdrop-filter: blur(12px);
+}
+
+.auth-brand { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.auth-brand img { display: block; width: 76px; height: 76px; object-fit: contain; }
+.auth-school-name {
+    max-width: 270px;
+    color: #062d76;
+    font-size: 19px;
+    line-height: 1.22;
+    font-weight: 800;
+    letter-spacing: -.45px;
+}
+
+.auth-heading { margin: 26px 0 21px; }
+.auth-kicker {
+    color: #b17b0b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.auth-heading h1 { margin: 7px 0 5px; color: #082f79; font-size: 25px; line-height: 1.2; font-weight: 800; }
+.auth-heading p { margin: 0; color: #60728f; font-size: 12px; }
+
+.auth-alert {
+    margin: 0 0 16px;
+    padding: 11px 13px;
+    border-radius: 9px;
+    text-align: left;
+    font-size: 11px;
+    line-height: 1.5;
+}
+.auth-alert.error { color: #9a1b28; background: #fff0f1; border: 1px solid #ffd3d7; }
+.auth-alert.success { color: #087443; background: #e9fff3; border: 1px solid #b9f0d0; }
+
+.auth-form { display: grid; gap: 13px; text-align: left; }
+.auth-field { display: grid; gap: 6px; margin: 0; }
+.auth-field-label { color: #183c79; font-size: 11px; font-weight: 700; }
+.auth-input-wrap {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0 13px;
+    border: 1px solid #d4e4fa;
+    border-radius: 10px;
+    background: #fafdff;
+    box-shadow: inset 0 1px 2px rgba(14, 63, 132, .025);
+    transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+}
+.auth-input-wrap:focus-within {
+    border-color: #4b8fe8;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(48, 119, 218, .12);
+}
+.auth-input-wrap svg {
+    flex: 0 0 17px;
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: #0b4ba7;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.auth-input-wrap input {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #12366f;
+    font: inherit;
+    font-size: 12px;
+    box-shadow: none;
+}
+.auth-input-wrap input::placeholder { color: #8b9db8; opacity: 1; }
+.auth-input-wrap input:focus { outline: 0; box-shadow: none; }
+
+.auth-submit {
+    width: 100%;
+    min-height: 47px;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 0;
+    border-radius: 10px;
+    background: linear-gradient(105deg, #06419e, #0759c8);
+    box-shadow: 0 7px 15px rgba(5, 65, 158, .18);
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.auth-submit span { font-size: 17px; line-height: 1; }
+.auth-submit:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(5, 65, 158, .24); filter: brightness(1.06); }
+.auth-submit:active { transform: translateY(0); }
+.auth-submit:focus-visible, .auth-bottom-link:focus-visible, .auth-forgot:focus-visible { outline: 3px solid rgba(255, 197, 46, .8); outline-offset: 3px; }
+
+.auth-forgot { display: inline-block; margin-top: 17px; color: #0646a7; text-decoration: none; font-size: 11px; font-weight: 700; }
+.auth-forgot:hover, .auth-bottom-link:hover { color: #c0870d; text-decoration: underline; }
+.auth-divider { display: flex; align-items: center; gap: 10px; margin: 19px 0 14px; }
+.auth-divider span { height: 1px; flex: 1; background: #e4edf9; }
+.auth-divider i { width: 5px; height: 5px; border-radius: 50%; background: #ffc52e; }
+.auth-bottom-link { color: #174b9d; text-decoration: none; font-size: 10px; font-weight: 700; }
+.auth-copyright { margin: 24px 0 0; color: #7286a4; font-size: 10px; text-align: center; }
+
+.auth-wave { position: fixed; z-index: 1; left: -5%; width: 110%; pointer-events: none; }
+.auth-wave-back {
+    bottom: -90px;
+    height: 235px;
+    background: linear-gradient(105deg, #8bbcff 0%, #4f94e8 48%, #a8ceff 100%);
+    clip-path: polygon(0 38%, 13% 48%, 26% 35%, 39% 51%, 52% 29%, 65% 45%, 78% 30%, 90% 43%, 100% 27%, 100% 100%, 0 100%);
+    opacity: .82;
+}
+.auth-wave-front {
+    bottom: -120px;
+    height: 220px;
+    background: linear-gradient(105deg, #07377f 0%, #0752bd 60%, #06377e 100%);
+    clip-path: polygon(0 42%, 14% 53%, 28% 41%, 42% 57%, 56% 39%, 70% 51%, 84% 35%, 100% 46%, 100% 100%, 0 100%);
+}
+
+@media (max-width: 540px) {
+    .auth-shell { justify-content: flex-start; padding: 76px 16px 25px; }
+    .auth-home { top: 25px; left: 19px; }
+    .auth-card { padding: 28px 22px 25px; border-radius: 16px; }
+    .auth-brand img { width: 68px; height: 68px; }
+    .auth-school-name { font-size: 17px; }
+    .auth-heading { margin: 22px 0 18px; }
+    .auth-heading h1 { font-size: 23px; }
+    .auth-wave-back { height: 170px; bottom: -85px; }
+    .auth-wave-front { height: 155px; bottom: -90px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .auth-page *, .auth-page *::before, .auth-page *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+
+/* Shared website header on all login pages */
+.auth-page { min-height: 100vh; }
+.auth-topbar {
+    position: relative;
+    top: auto;
+    z-index: 20;
+    min-height: 76px;
+    height: auto;
+    gap: 18px;
+}
+.auth-topbar .brand { flex: 0 1 310px; }
+.auth-topbar .brand span { line-height: 1.25; }
+.auth-topbar nav { justify-content: flex-end; flex-wrap: wrap; row-gap: 10px; }
+.auth-topbar nav a { white-space: nowrap; transition: color .2s ease, background .2s ease; }
+.auth-topbar nav a:hover { color: #0752bd; }
+.auth-topbar nav a.auth-nav-active {
+    color: #06419e;
+    background: #eaf3ff;
+    border-radius: 8px;
+    padding: 9px 12px;
+}
+.auth-topbar nav a.outline.auth-nav-active { border-color: #0752bd; }
+.auth-shell {
+    min-height: calc(100vh - 76px);
+    padding-top: 38px;
+}
+@media (max-width: 850px) {
+    .auth-topbar { align-items: center; }
+    .auth-topbar nav { justify-content: flex-start; }
+}
+@media (max-width: 600px) {
+    .auth-topbar { padding: 13px 16px; gap: 12px; }
+    .auth-topbar .brand { max-width: 100%; }
+    .auth-topbar .brand img { width: 42px; height: 42px; }
+    .auth-topbar .brand span { font-size: 12px; }
+    .auth-topbar nav { width: 100%; gap: 8px 13px; }
+    .auth-topbar nav a { font-size: 11px; }
+    .auth-shell { min-height: calc(100vh - 130px); padding: 34px 16px 25px; }
+}

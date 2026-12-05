@@ -1,0 +1,153 @@
+/* ==========================================================
+   MAUDE INTERNATIONAL SCHOOL ACADEMY — HOMEPAGE
+   Save as: homepage.css
+   Hero image: public/img/maude-hero-students.png
+========================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+.maude-home{
+ --maude-blue:#0752b8;--maude-dark:#062f78;--maude-deep:#05265f;
+ --maude-gold:#ffc52e;--maude-pale:#eff5ff;--maude-ink:#102b57;
+ --maude-muted:#64748b;--maude-line:#dce8fa;
+ width:100%;max-width:none;margin:0;color:var(--maude-ink);
+ background:#f5f8ff;font-family:Inter,Arial,sans-serif;overflow:hidden
+}
+.maude-home *,.maude-home *:before,.maude-home *:after{box-sizing:border-box}
+.maude-home a{text-decoration:none}
+.maude-section-container{width:min(1500px,calc(100% - 64px));margin:0 auto}
+
+/* HERO */
+.maude-home .maude-hero{
+ min-height:440px;position:relative;isolation:isolate;display:flex;align-items:center;
+ overflow:hidden;background:#063b91 url("public/img/maude-hero-students.png") center 42%/cover no-repeat;
+ border-radius:0;box-shadow:none
+}
+.maude-home .maude-hero:before{
+ content:"";position:absolute;inset:0;z-index:0;
+ background:linear-gradient(90deg,rgba(4,43,111,.98) 0%,rgba(4,55,133,.94) 31%,rgba(4,55,133,.62) 47%,rgba(4,55,133,.04) 72%)
+}
+.maude-home .maude-hero-inner{width:min(1500px,calc(100% - 64px));margin:auto;position:relative;z-index:2}
+.maude-home .maude-hero-content{width:min(560px,50%);padding:58px 0 78px;animation:maudeHeroIn .8s ease both}
+.maude-home .maude-hero-label{display:inline-flex;align-items:center;gap:10px;color:#fff;font-size:13px;font-weight:700;margin:0 0 18px}
+.maude-home .maude-hero-label span{width:9px;height:9px;border-radius:50%;background:var(--maude-gold);box-shadow:0 0 0 5px #ffc52e2c}
+.maude-home .maude-hero h1{color:#fff;max-width:580px;font-size:clamp(36px,4.3vw,60px);font-weight:900;line-height:1.06;letter-spacing:-1.5px;margin:0 0 18px}
+.maude-home .maude-hero h1 span{color:var(--maude-gold)}
+.maude-home .maude-hero p{color:#fff;max-width:470px;font-size:16px;line-height:1.65;margin:0 0 24px}
+.maude-home .maude-hero-buttons{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.maude-home .maude-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:12px 23px;border-radius:8px;font-size:14px;font-weight:800;transition:transform .2s,background .2s,box-shadow .2s}
+.maude-home .maude-btn:hover{transform:translateY(-3px)}
+.maude-home .maude-btn-primary{color:#082f72;background:var(--maude-gold);box-shadow:0 5px 14px #0002}
+.maude-home .maude-btn-primary:hover{background:#ffda68}
+.maude-home .maude-btn-outline{color:#fff;border:1px solid #ffffffbd;background:#ffffff12}
+.maude-home .maude-btn-blue{color:#fff;background:var(--maude-blue)}
+.maude-home .maude-hero-wave{position:absolute;z-index:3;height:48px;bottom:-1px;left:0;width:100%;background:#f5f8ff;clip-path:polygon(0 58%,15% 75%,29% 64%,45% 30%,61% 13%,77% 31%,91% 23%,100% 4%,100% 100%,0 100%)}
+
+/* VALUE CARDS AND STATISTICS */
+.maude-home .maude-values{width:min(1500px,calc(100% - 64px));margin:-1px auto 14px;position:relative;z-index:4;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.maude-home .maude-value-card{min-height:92px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;background:#fff;border:1px solid var(--maude-line);border-radius:12px;box-shadow:0 4px 14px #0d418c12;color:var(--maude-dark);transition:transform .2s,box-shadow .2s}
+.maude-home .maude-value-card:hover{transform:translateY(-4px);box-shadow:0 8px 20px #0d418c20}
+.maude-home .maude-value-card i{color:var(--maude-blue);font-size:25px}
+.maude-home .maude-value-card strong{font-size:13px;line-height:1.25}
+.maude-home .maude-stats-section{padding:22px 0 38px;background:#f5f8ff}
+.maude-home .maude-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.maude-home .maude-stat{background:#fff;border:1px solid #e0eaff;border-radius:12px;text-align:center;padding:21px 12px;box-shadow:0 5px 18px #0e397410}
+.maude-home .maude-stat-icon{width:44px;height:44px;margin:0 auto 10px;display:grid;place-items:center;border-radius:12px;background:#eaf2ff;color:var(--maude-blue);font-size:20px}
+.maude-home .maude-stat h2{margin:0 0 4px;color:var(--maude-dark);font-size:29px;font-weight:900}
+.maude-home .maude-stat p{margin:0;color:var(--maude-muted);font-size:13px;font-weight:700}
+
+/* COMMON SECTIONS */
+.maude-home .maude-section{padding:72px 0;scroll-margin-top:90px;background:#fff}
+.maude-home .maude-eyebrow{display:inline-block;color:var(--maude-blue);font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:12px}
+.maude-home .maude-section-heading{max-width:760px;margin:0 auto 35px;text-align:center}
+.maude-home .maude-section-heading h2,.maude-home .maude-about-text h2{color:#102f61;font-size:clamp(27px,3vw,39px);line-height:1.2;margin:0 0 14px;font-weight:900}
+.maude-home .maude-section-heading p,.maude-home .maude-about-text p{color:var(--maude-muted);font-size:15px;line-height:1.8}
+
+/* ABOUT */
+.maude-home .maude-about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.maude-home .maude-about-image{position:relative}
+.maude-home .maude-about-image img{display:block;width:100%;height:420px;object-fit:cover;object-position:center;border-radius:13px;box-shadow:12px 12px 0 #e5efff}
+.maude-home .maude-about-text h2{margin-bottom:17px}
+.maude-home .maude-about-text p{margin:0 0 13px}
+.maude-home .maude-check-list{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:12px}
+.maude-home .maude-check-list li{color:#334155;font-size:14px}
+.maude-home .maude-check-list i{color:#0c9b62;margin-right:9px}
+
+/* LEARNING FEATURES */
+.maude-home .maude-features-section{background:#f3f7ff}
+.maude-home .maude-feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.maude-home .maude-feature-card{padding:27px 24px;background:#fff;border:1px solid #e2ebfa;border-radius:12px;box-shadow:0 4px 15px #0c36700b;transition:transform .25s,box-shadow .25s}
+.maude-home .maude-feature-card:hover{transform:translateY(-5px);box-shadow:0 12px 24px #0c36701a}
+.maude-home .maude-feature-icon{width:49px;height:49px;display:grid;place-items:center;border-radius:12px;background:#eaf2ff;color:var(--maude-blue);font-size:21px;margin-bottom:17px}
+.maude-home .maude-feature-card h3{color:#12366e;font-size:17px;margin:0 0 10px}
+.maude-home .maude-feature-card p{color:var(--maude-muted);font-size:14px;line-height:1.7;margin:0}
+
+/* SCIENCE / ICT FEATURE */
+.maude-home .maude-science{padding:76px 0;color:#fff;background:linear-gradient(90deg,#042763f5,#04367ed9),url("https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1800&q=85") center/cover}
+.maude-home .maude-science-content{max-width:680px}
+.maude-home .maude-eyebrow-light{color:#ffd45b}
+.maude-home .maude-science h2{color:#fff;font-size:clamp(28px,3.5vw,43px);line-height:1.15;margin:0 0 15px}
+.maude-home .maude-science p{color:#edf4ff;font-size:15px;line-height:1.8;margin:0 0 24px}
+
+/* NEWS */
+.maude-home .maude-news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.maude-home .maude-news-card{padding:24px;border:1px solid #e1eaf8;border-radius:12px;background:#fff;box-shadow:0 4px 15px #0c36700d}
+.maude-home .maude-news-date{color:var(--maude-blue);font-size:12px;font-weight:800;margin-bottom:13px}
+.maude-home .maude-news-date i{margin-right:6px}
+.maude-home .maude-news-card h3{color:#14376e;font-size:17px;margin:0 0 10px}
+.maude-home .maude-news-card p{color:var(--maude-muted);font-size:14px;line-height:1.7;margin:0}
+.maude-home .maude-no-news{grid-column:1/-1;text-align:center;padding:35px;background:#fff;border:1px solid #e1eaf8;border-radius:12px;color:var(--maude-muted)}
+.maude-home .maude-no-news>i{font-size:28px;color:var(--maude-blue)}
+
+/* CTA AND FOOTER */
+.maude-home .maude-cta{padding:65px 0;text-align:center;color:#fff;background:linear-gradient(120deg,#073477,#0752b5)}
+.maude-home .maude-cta h2{color:#fff;font-size:clamp(27px,3vw,38px);margin:0 0 12px}
+.maude-home .maude-cta p{color:#e7f0ff;margin:0 0 23px}
+.maude-home .maude-cta-buttons{justify-content:center}
+.maude-home .maude-footer{padding:55px 0 0;background:#06285f;color:#dbe8ff;scroll-margin-top:80px}
+.maude-home .maude-footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:35px;padding-bottom:38px}
+.maude-home .maude-footer-brand{color:#fff;font-size:18px;font-weight:900;margin-bottom:15px}
+.maude-home .maude-footer h3{color:#fff;font-size:15px;margin:0 0 17px}
+.maude-home .maude-footer p{color:#c4d5f0;font-size:13px;line-height:1.8;margin:0 0 11px}
+.maude-home .maude-footer a{display:block;width:fit-content;color:#c4d5f0;font-size:13px;margin:0 0 12px;transition:color .2s}
+.maude-home .maude-footer a:hover{color:#ffd15a}
+.maude-home .maude-footer p i{width:18px;color:#ffd15a}
+.maude-home .maude-footer-bottom{border-top:1px solid #ffffff26;padding:19px 0;text-align:center;color:#a9bfdf;font-size:12px}
+
+/* SCROLL REVEAL */
+.maude-home .maude-reveal{opacity:0;transform:translateY(22px);transition:opacity .65s,transform .65s}
+.maude-home .maude-reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes maudeHeroIn{from{opacity:0;transform:translateX(-22px)}to{opacity:1;transform:translateX(0)}}
+
+/* FULL-WIDTH PAGE FIX */
+body:has(.maude-home) main.container{width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+body:has(.maude-home){overflow-x:hidden}
+@media(min-width:1400px){.maude-home .maude-hero{min-height:470px}.maude-home .maude-section{padding:82px 0}}
+@media(max-width:900px){
+ .maude-home .maude-hero{min-height:410px;background-position:58% center}
+ .maude-home .maude-hero-content{width:58%}
+ .maude-home .maude-feature-grid{grid-template-columns:repeat(2,1fr)}
+ .maude-home .maude-footer-grid{grid-template-columns:repeat(2,1fr)}
+ .maude-home .maude-about-grid{gap:35px}
+}
+@media(max-width:640px){
+ .maude-section-container,.maude-home .maude-hero-inner,.maude-home .maude-values{width:calc(100% - 30px)}
+ .maude-home .maude-hero{min-height:500px;background-position:61% center}
+ .maude-home .maude-hero:before{background:linear-gradient(90deg,rgba(4,43,111,.97),rgba(4,43,111,.84) 58%,rgba(4,43,111,.3))}
+ .maude-home .maude-hero-content{width:94%;padding:55px 0 85px}
+ .maude-home .maude-hero h1{font-size:36px}
+ .maude-home .maude-hero p{font-size:14px;max-width:340px}
+ .maude-home .maude-values{grid-template-columns:repeat(2,1fr);gap:9px}
+ .maude-home .maude-value-card{min-height:82px}
+ .maude-home .maude-stats{grid-template-columns:repeat(2,1fr);gap:10px}
+ .maude-home .maude-stat{padding:17px 8px}
+ .maude-home .maude-stat h2{font-size:25px}
+ .maude-home .maude-section{padding:55px 0}
+ .maude-home .maude-about-grid{grid-template-columns:1fr;gap:30px}
+ .maude-home .maude-about-image img{height:280px}
+ .maude-home .maude-feature-grid,.maude-home .maude-news-grid{grid-template-columns:1fr}
+ .maude-home .maude-footer-grid{grid-template-columns:1fr 1fr;gap:25px 18px}
+}
+@media(prefers-reduced-motion:reduce){
+ .maude-home *,.maude-home *:before,.maude-home *:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+ .maude-home .maude-reveal{opacity:1;transform:none}
+}

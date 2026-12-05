@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 250" role="img" aria-labelledby="title desc">
+  <title id="title">Maude International School Academy crest</title>
+  <desc id="desc">A red and white school shield with a blue and gold outline.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8d86b"/>
+      <stop offset="1" stop-color="#b88920"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#124d9c"/>
+      <stop offset="1" stop-color="#062b68"/>
+    </linearGradient>
+  </defs>
+  <path d="M110 8 202 38v78c0 61-38 102-92 126-54-24-92-65-92-126V38z"
+        fill="url(#navy)" stroke="url(#gold)" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M110 27 184 51v64c0 47-28 80-74 103-46-23-74-56-74-103V51z"
+        fill="#fff" stroke="#fff" stroke-width="2"/>
+  <path d="M36 56 110 33v186c-44-23-70-55-70-104V56z" fill="#c91f3a"/>
+  <path d="M184 56 110 33v186c44-23 70-55 70-104V56z" fill="#c91f3a"/>
+  <path d="M68 47 151 198" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+  <path d="M104 88 127 113 109 143 91 119z" fill="#102c54" stroke="#d4af37" stroke-width="3"/>
+  <path d="M109 97 109 162M94 121 125 121" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M27 174 Q110 218 193 174 L183 207 Q110 243 37 207Z"
+        fill="url(#navy)" stroke="url(#gold)" stroke-width="5"/>
+  <text x="110" y="203" text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="16" font-weight="800" letter-spacing="2" fill="#fff">MAUDE</text>
+</svg>
